@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal de Compras - Unimed</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- MENU LATERAL -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h1>Unimed</h1>
+
+            <p>Portal de Compras</p>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li class="ativo">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-file-circle-plus"></i>
+                    Solicitações de Compra
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cotações
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Mapa Comparativo
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Aprovações
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-truck"></i>
+                    Fornecedores
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-file-invoice"></i>
+                    Ordens de Compra
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-chart-column"></i>
+                    Indicadores
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-file-lines"></i>
+                    Relatórios
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    Administração
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="conteudo">
+
+        <!-- TOPO -->
+
+        <header>
+
+            <div>
+
+                <h1>Bem-vindo, Gustavo 👋</h1>
+
+                <p>Portal Corporativo de Compras Hospitalares</p>
+
+            </div>
+
+            <div class="topo-direita">
+
+                <input
+                        type="text"
+                        placeholder="Pesquisar...">
+
+                <div class="perfil">
+
+                    <div class="avatar">
+
+                        GS
+
+                    </div>
+
+                    <div>
+
+                        <strong>Gustavo Soares</strong>
+
+                        <p>Comprador</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- DASHBOARD -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <div class="icone verde">
+
+                    <i class="fa-solid fa-file-circle-plus"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Solicitações Abertas</h4>
+
+                    <h2 id="abertas">42</h2>
+
+                    <span>+12%</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone azul">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Solicitações em Andamento</h4>
+
+                    <h2 id="andamento">15</h2>
+
+                    <span>-8%</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone laranja">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Solicitações Fechadas</h4>
+
+                    <h2 id="fechadas">128</h2>
+
+                    <span>+15%</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone roxo">
+
+                    <i class="fa-solid fa-file-invoice"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Ordens de Compra</h4>
+
+                    <h2 id="oc">124</h2>
+
+                    <span>Geradas</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone verde">
+
+                    <i class="fa-solid fa-money-bill-trend-up"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Saving</h4>
+
+                    <h2>R$ 245.780</h2>
+
+                    <span>+18%</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone azul">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>SLA Médio</h4>
+
+                    <h2>6,2 dias</h2>
+
+                    <span>-1,3 dias</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone vermelho">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Produtos em Atraso</h4>
+
+                    <h2>09</h2>
+
+                    <span>Monitorar</span>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icone verde">
+
+                    <i class="fa-solid fa-box"></i>
+
+                </div>
+
+                <div>
+
+                    <h4>Ordens Parciais</h4>
+
+                    <h2>14</h2>
+
+                    <span>Em andamento</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GRÁFICOS -->
+
+        <section class="graficos">
+
+            <div class="grafico">
+
+                <h3>Compras por Categoria</h3>
+
+                <canvas id="graficoCategoria"></canvas>
+
+            </div>
+
+            <div class="grafico">
+
+                <h3>Compras por Hospital</h3>
+
+                <canvas id="graficoHospital"></canvas>
+
+            </div>
+
+            <div class="grafico">
+
+                <h3>Saving Acumulado</h3>
+
+                <canvas id="graficoSaving"></canvas>
+
+            </div>
+
+        </section>
+                <!-- ÚLTIMAS SOLICITAÇÕES -->
+
+        <section class="conteudo-inferior">
+
+            <div class="painel tabela-solicitacoes">
+
+                <div class="titulo">
+
+                    <h2>Últimas Solicitações Recebidas</h2>
+
+                    <button class="btn-verde">
+                        Nova Solicitação
+                    </button>
+
+                </div>
+
+                <table>
+
+                    <thead>
+
+                    <tr>
+
+                        <th>Nº Solicitação</th>
+                        <th>Solicitante</th>
+                        <th>Centro de Custo</th>
+                        <th>Valor Estimado</th>
+                        <th>Status</th>
+                        <th>Ação</th>
+
+                    </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                    <tr>
+
+                        <td>SC-2026-00543</td>
+
+                        <td>Farmácia Hospitalar</td>
+
+                        <td>Hospital Unimed</td>
+
+                        <td>R$ 18.750,00</td>
+
+                        <td>
+
+                            <span class="status azul">
+
+                                Em Cotação
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="btn-pequeno">
+
+                                Abrir
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>SC-2026-00542</td>
+
+                        <td>UTI Adulto</td>
+
+                        <td>Hospital Unimed</td>
+
+                        <td>R$ 32.600,00</td>
+
+                        <td>
+
+                            <span class="status laranja">
+
+                                Em Aprovação
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="btn-pequeno">
+
+                                Abrir
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>SC-2026-00541</td>
+
+                        <td>Centro Cirúrgico</td>
+
+                        <td>Hospital Barra</td>
+
+                        <td>R$ 9.850,00</td>
+
+                        <td>
+
+                            <span class="status verde">
+
+                                Fechada
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="btn-pequeno">
+
+                                Gerar OC
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>SC-2026-00540</td>
+
+                        <td>Almoxarifado</td>
+
+                        <td>Hospital Resende</td>
+
+                        <td>R$ 11.280,00</td>
+
+                        <td>
+
+                            <span class="status vermelho">
+
+                                Atrasada
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <button class="btn-pequeno">
+
+                                Ver
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- APROVAÇÕES -->
+
+            <div class="painel aprovacoes">
+
+                <h2>Aprovações Pendentes</h2>
+
+                <div class="aprovacao">
+
+                    <div>
+
+                        <h4>MC-2026-000125</h4>
+
+                        <p>Materiais Hospitalares</p>
+
+                        <small>
+
+                            Valor: R$ 28.450,00
+
+                        </small>
+
+                    </div>
+
+                    <div>
+
+                        <span class="etapa">
+
+                            Gerente
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="aprovacao">
+
+                    <div>
+
+                        <h4>MC-2026-000124</h4>
+
+                        <p>Medicamentos</p>
+
+                        <small>
+
+                            Valor: R$ 76.800,00
+
+                        </small>
+
+                    </div>
+
+                    <div>
+
+                        <span class="etapa diretor">
+
+                            Diretor
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="aprovacao">
+
+                    <div>
+
+                        <h4>MC-2026-000123</h4>
+
+                        <p>Equipamentos</p>
+
+                        <small>
+
+                            Valor: R$ 215.000,00
+
+                        </small>
+
+                    </div>
+
+                    <div>
+
+                        <span class="etapa executiva">
+
+                            Diretoria
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ORDENS DE COMPRA -->
+
+        <section class="painel">
+
+            <div class="titulo">
+
+                <h2>Ordens de Compra</h2>
+
+                <button class="btn-verde">
+
+                    Nova Ordem
+
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>OC</th>
+                    <th>Fornecedor</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                    <th>Entrega</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                <tr>
+
+                    <td>OC-2026-00102</td>
+
+                    <td>Hospitalar Brasil</td>
+
+                    <td>R$ 28.500,00</td>
+
+                    <td>
+
+                        <span class="status verde">
+
+                            Entregue
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        02/07/2026
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>OC-2026-00103</td>
+
+                    <td>Cremer</td>
+
+                    <td>R$ 12.450,00</td>
+
+                    <td>
+
+                        <span class="status amarelo">
+
+                            Parcial
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        08/07/2026
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>OC-2026-00104</td>
+
+                    <td>BD</td>
+
+                    <td>R$ 65.000,00</td>
+
+                    <td>
+
+                        <span class="status azul">
+
+                            Faturada
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        10/07/2026
+
+                    </td>
+
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+
+        <!-- AVALIAÇÃO DOS FORNECEDORES -->
+
+        <section class="painel">
+
+            <h2>Avaliação de Fornecedores</h2>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>Fornecedor</th>
+                    <th>Nota</th>
+                    <th>Qualidade</th>
+                    <th>Prazo</th>
+                    <th>Entrega</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                <tr>
+
+                    <td>Hospitalar Brasil</td>
+
+                    <td>98%</td>
+
+                    <td>99%</td>
+
+                    <td>98%</td>
+
+                    <td>100%</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cremer</td>
+
+                    <td>95%</td>
+
+                    <td>96%</td>
+
+                    <td>95%</td>
+
+                    <td>94%</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>BD</td>
+
+                    <td>99%</td>
+
+                    <td>100%</td>
+
+                    <td>99%</td>
+
+                    <td>99%</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Johnson & Johnson</td>
+
+                    <td>97%</td>
+
+                    <td>98%</td>
+
+                    <td>97%</td>
+
+                    <td>96%</td>
+
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+                <!-- INDICADORES FINANCEIROS -->
+
+        <section class="indicadores-financeiros">
+
+            <div class="painel indicador">
+
+                <div class="icone-financeiro verde">
+                    <i class="fa-solid fa-sack-dollar"></i>
+                </div>
+
+                <div>
+
+                    <h5>Valor Total Comprado</h5>
+
+                    <h2>R$ 5.284.320,58</h2>
+
+                    <p>Últimos 12 meses</p>
+
+                </div>
+
+            </div>
+
+            <div class="painel indicador">
+
+                <div class="icone-financeiro azul">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <div>
+
+                    <h5>Saving Acumulado</h5>
+
+                    <h2>R$ 482.456,12</h2>
+
+                    <p>Economia de 8,36%</p>
+
+                </div>
+
+            </div>
+
+            <div class="painel indicador">
+
+                <div class="icone-financeiro vermelho">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+
+                <div>
+
+                    <h5>Produtos em Atraso</h5>
+
+                    <h2>09</h2>
+
+                    <p>Necessitam acompanhamento</p>
+
+                </div>
+
+            </div>
+
+            <div class="painel indicador">
+
+                <div class="icone-financeiro roxo">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div>
+
+                    <h5>Avaliação Média</h5>
+
+                    <h2>97,6%</h2>
+
+                    <p>Fornecedores homologados</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RODAPÉ -->
+
+        <footer>
+
+            <div class="footer-esquerda">
+
+                <h3>Portal Corporativo de Compras</h3>
+
+                <p>
+
+                    Sistema Integrado de Compras Hospitalares
+
+                </p>
+
+            </div>
+
+            <div class="footer-direita">
+
+                <p>
+
+                    Desenvolvido para Gestão de Compras
+
+                </p>
+
+                <strong>
+
+                    © 2026 Unimed
+
+                </strong>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
